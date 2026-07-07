@@ -1,9 +1,5 @@
 # Coffee Order AI Chatbot (DB 연동 버전)
 
-FastAPI + OpenAI + PyTorch 기반 커피 주문 챗봇 예제입니다.
-기존 챗봇 구조를 유지하면서, `fastapi_board_mysql_project`를 참고하여
-**회원가입/로그인**과 **회원·메뉴·주문·결제 정보의 DB 저장**을 SQLAlchemy ORM으로 구현했습니다.
-
 ## 주요 기능
 
 - PyTorch 간단 의도 분류 모델 (기존 유지)
