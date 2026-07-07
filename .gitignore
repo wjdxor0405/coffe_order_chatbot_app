@@ -7,3 +7,7 @@ __pycache__/
 .vscode/
 *.log
 .DS_Store
+
+# SQLite DB 파일
+*.db
+coffee_chatbot.db

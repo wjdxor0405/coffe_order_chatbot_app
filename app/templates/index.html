@@ -103,6 +103,56 @@
 
             <!-- 오른쪽 사이드 패널입니다. -->
             <aside class="side-panel">
+                <!-- 회원 인증(로그인/회원가입) 카드입니다. -->
+                <section class="info-card auth-card">
+                    <!-- 카드 제목입니다. -->
+                    <h2>회원</h2>
+
+                    <!-- 로그인하지 않았을 때 보이는 영역입니다. -->
+                    <div id="authForms">
+                        <!-- 로그인/회원가입 전환 탭입니다. -->
+                        <div class="auth-tabs">
+                            <!-- 로그인 탭 버튼입니다. -->
+                            <button type="button" class="auth-tab active" data-tab="login">로그인</button>
+                            <!-- 회원가입 탭 버튼입니다. -->
+                            <button type="button" class="auth-tab" data-tab="signup">회원가입</button>
+                        </div>
+
+                        <!-- 로그인 폼입니다. -->
+                        <form id="loginForm" class="auth-form">
+                            <!-- 아이디 입력창입니다. -->
+                            <input id="loginUsername" type="text" placeholder="아이디" autocomplete="username" required />
+                            <!-- 비밀번호 입력창입니다. -->
+                            <input id="loginPassword" type="password" placeholder="비밀번호" autocomplete="current-password" required />
+                            <!-- 로그인 버튼입니다. -->
+                            <button class="primary-button" type="submit">로그인</button>
+                        </form>
+
+                        <!-- 회원가입 폼입니다.(기본 숨김) -->
+                        <form id="signupForm" class="auth-form hidden">
+                            <!-- 아이디 입력창입니다. -->
+                            <input id="signupUsername" type="text" placeholder="아이디 (3자 이상)" autocomplete="username" required />
+                            <!-- 이름 입력창입니다. -->
+                            <input id="signupName" type="text" placeholder="이름" autocomplete="name" required />
+                            <!-- 비밀번호 입력창입니다. -->
+                            <input id="signupPassword" type="password" placeholder="비밀번호 (4자 이상)" autocomplete="new-password" required />
+                            <!-- 회원가입 버튼입니다. -->
+                            <button class="primary-button" type="submit">회원가입</button>
+                        </form>
+
+                        <!-- 인증 관련 안내 메시지 영역입니다. -->
+                        <p id="authMessage" class="auth-message"></p>
+                    </div>
+
+                    <!-- 로그인했을 때 보이는 영역입니다.(기본 숨김) -->
+                    <div id="userInfo" class="user-info hidden">
+                        <!-- 환영 문구입니다. -->
+                        <span id="welcomeText">환영합니다</span>
+                        <!-- 로그아웃 버튼입니다. -->
+                        <button id="logoutButton" class="ghost-button" type="button">로그아웃</button>
+                    </div>
+                </section>
+
                 <!-- 의도 분석 결과 카드입니다. -->
                 <section class="info-card">
                     <!-- 카드 제목입니다. -->
@@ -142,6 +192,19 @@
                     <div class="total-row"><span>총액</span><strong id="totalPrice">0원</strong></div>
                     <!-- 결제 버튼입니다. -->
                     <button id="checkoutButton" class="checkout-button" type="button">데모 결제 진행</button>
+                </section>
+
+                <!-- 주문내역 카드입니다.(로그인 시 결제 완료된 주문 목록 표시) -->
+                <section class="info-card">
+                    <!-- 카드 제목 영역입니다. -->
+                    <div class="section-title-row compact">
+                        <!-- 주문내역 제목입니다. -->
+                        <h2>주문내역</h2>
+                        <!-- 새로고침 버튼입니다. -->
+                        <button id="refreshOrdersButton" class="ghost-button" type="button">새로고침</button>
+                    </div>
+                    <!-- 주문내역 목록이 표시될 영역입니다. -->
+                    <div id="orderList" class="order-list">로그인 후 주문내역을 확인할 수 있습니다.</div>
                 </section>
             </aside>
         </section>

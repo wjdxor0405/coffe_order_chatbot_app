@@ -451,3 +451,112 @@ body {
         max-width: 86%;
     }
 }
+
+/* ===== 회원 인증(로그인/회원가입) 카드 ===== */
+/* 요소 숨김 처리를 위한 공용 클래스입니다. */
+.hidden {
+    display: none !important;
+}
+
+/* 인증 카드 상단 여백을 조정합니다. */
+.auth-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* 로그인/회원가입 전환 탭 묶음입니다. */
+.auth-tabs {
+    display: flex;
+    gap: 8px;
+}
+
+/* 개별 탭 버튼 스타일입니다. */
+.auth-tab {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    border-radius: 12px;
+    background: #ffffff;
+    color: #64748b;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+/* 현재 선택된 탭 스타일입니다. */
+.auth-tab.active {
+    background: linear-gradient(135deg, #8b5cf6, #14b8a6);
+    color: #ffffff;
+    border-color: transparent;
+}
+
+/* 인증 폼 세로 배치입니다. */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* 인증 입력창 스타일입니다. */
+.auth-form input {
+    padding: 12px 14px;
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+}
+
+/* 인증 입력창 포커스 스타일입니다. */
+.auth-form input:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
+}
+
+/* 인증 안내 메시지 기본 스타일입니다. */
+.auth-message {
+    margin: 4px 0 0;
+    font-size: 13px;
+    font-weight: 700;
+    color: #0f766e;
+    min-height: 18px;
+}
+
+/* 오류 안내 메시지 색상입니다. */
+.auth-message.error {
+    color: #dc2626;
+}
+
+/* 로그인 후 사용자 정보 영역입니다. */
+.user-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* 환영 문구 스타일입니다. */
+#welcomeText {
+    font-weight: 800;
+    color: #4c1d95;
+}
+
+/* ===== 주문내역 목록 ===== */
+/* 주문내역 목록 컨테이너입니다. */
+.order-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+    color: #334155;
+}
+
+/* 주문내역 항목 스타일입니다. */
+.order-item {
+    padding: 10px 12px;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.7);
+    font-weight: 600;
+    line-height: 1.4;
+}
